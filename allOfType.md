@@ -15,7 +15,7 @@ Forms logical conjunction of result of `Operator` acting on each of `Types`.
 ### Member types
 `value_type` - type of field `value`. May not be `bool` but should be castable to this type.
 ### Member functions
-`constexpr operator value_type () const noexcept` - casts whole object to its `valu_type` returning `value`.
+`constexpr operator value_type () const noexcept` - casts whole object to its `value_type` returning `value`.
 ## Usage example
 ```c++
 #include "algorithm/allOfType.h"
