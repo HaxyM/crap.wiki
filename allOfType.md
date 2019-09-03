@@ -26,5 +26,6 @@ template <class ... FieldTypes> class MyAwsomeTuple
  public:
  MyAwsomeTuple() //Default constructor is noexcept if none of field may throw while being defaultly constructed.
    noexcept(crap :: allOfType<std :: is_nothrow_default_constructible, FieldTypes...>{});
+ /*Some more code.*/
 };
 ```
