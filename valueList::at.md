@@ -1,0 +1,33 @@
+# crap :: valueList <Type, Values...> :: at
+
+Defined in "utility/valuelist.h"
+***
+```c++
+template <class Type, Type ... Values> struct valueList
+{
+ /*...*/
+ template <std :: size_t N> constexpr const static Type at = At <N> :: value;
+ /*...*/
+};
+```
+***
+Member constant of valueList. Stores value from collection present at possition `N`. Passing `N` larger than or equal to `size` (see [valueList](https://github.com/HaxyM/crap/wiki/valueList)) will cause compilation error `Index out of range.`
+## Template parameters
+* `N` - possition of element to access. If `N` is larger than or equal to `size` (see [valueList](https://github.com/HaxyM/crap/wiki/valueList)) compilation error `Index out of range.` will appear.
+## Usage example
+```c++
+#include "utility/valuelist.h"
+
+#include <iostream>
+
+int main()
+{
+ using test = crap :: valueList<unsigned int, 0u, 1u, 42u, 4u, 5u, 6u, 7u>;
+ std :: cout << test :: template at<3u> << std :: endl;
+ return 0;
+}
+```
+### Possible output
+> 42
+## See also
+[valueList](https://github.com/HaxyM/crap/wiki/valueList)
