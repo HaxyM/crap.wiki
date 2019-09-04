@@ -12,8 +12,8 @@ Basic structure storing and operating on `Values...` of type `Type`.
 ***
 ## Layout
 ### Member constants
-* `size` - number of values being stored.
-* `at` - value stored at passed position. Avaliable since C++14 language version.
+* `size` - number of values being stored (for details see [valueList :: size](https://github.com/HaxyM/crap/wiki/valueList::size)).
+* `at` - value stored at passed position. Avaliable since C++14 language version (for details see [valueList :: at](https://github.com/HaxyM/crap/wiki/valueList::at)).
 ### Member types
 * `At` - give random access to elements stored in collection.
 * `Till` - creates subset of collection since begining till passed point.
@@ -37,4 +37,6 @@ int main()
 ### Possible output
 > 0, 1, 2, 3, 4, 5, 6, 7, 
 ## See also
-[printer :: print](https://github.com/HaxyM/crap/wiki/printer::print)
+* [printer :: print](https://github.com/HaxyM/crap/wiki/printer::print)
+* [valueList :: at](https://github.com/HaxyM/crap/wiki/valueList::at)
+* [valueList :: size](https://github.com/HaxyM/crap/wiki/valueList::size)
