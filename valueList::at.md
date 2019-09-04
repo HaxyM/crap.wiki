@@ -11,9 +11,9 @@ template <class Type, Type ... Values> struct valueList
 };
 ```
 ***
-Member constant of valueList. Stores value from collection present at possition `N`. Passing `N` larger than or equal to `size` (see [valueList](https://github.com/HaxyM/crap/wiki/valueList)) will cause compilation error `Index out of range.`
+Member constant of valueList. Stores value from collection present at possition `N`. Passing `N` larger than or equal to `size` (see [valueList::size](https://github.com/HaxyM/crap/wiki/valueList::size)) will cause compilation error `Index out of range.`
 ## Template parameters
-* `N` - possition of element to access. If `N` is larger than or equal to `size` (see [valueList](https://github.com/HaxyM/crap/wiki/valueList)) compilation error `Index out of range.` will appear.
+* `N` - possition of element to access. If `N` is larger than or equal to `size` (see [valueList::size](https://github.com/HaxyM/crap/wiki/valueList::size)) compilation error `Index out of range.` will appear.
 ## Usage example
 ```c++
 #include "utility/valuelist.h"
@@ -30,4 +30,5 @@ int main()
 ### Possible output
 > 42
 ## See also
-[valueList](https://github.com/HaxyM/crap/wiki/valueList)
+* [valueList](https://github.com/HaxyM/crap/wiki/valueList)
+* [valueList :: at](https://github.com/HaxyM/crap/wiki/valueList::at)
