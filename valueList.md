@@ -1,0 +1,40 @@
+# crap :: valueList
+Defined in "utility/valuelist.h"
+***
+```c++
+template <class Type, Type ... Values> struct valueList;
+```
+***
+Basic structure storing and operating on `Values...` of type `Type`.
+## Template parameters
+* `Type` - type of values being stored.
+* `Values...` - values being stored.
+***
+## Layout
+### Member constants
+* `size` - number of values being stored.
+* `at` - value stored at passed position. Avaliable since C++14 language version.
+### Member types
+* `At` - give random access to elements stored in collection.
+* `Till` - creates subset of collection since begining till passed point.
+* `Since` - creates subset of collection since passed point till end.
+* `copy` - copies whole collection to passed container.
+* `till` - copies subset of collection since begining till passed point into passed container.
+* `since` - copies subset of collection since passed point into passed container.
+## Usage example
+```c++
+#include "utility/printer.h"
+#include "utility/valuelist.h"
+
+#include <iostream>
+
+int main()
+{
+ using test = crap :: valueList<unsigned int, 0u, 1u, 2u, 3u, 4u, 5u, 6u, 7u>;
+ crap :: printer :: print(std :: cout, ", ", test{});
+}
+```
+### Possible output
+> 0, 1, 2, 3, 4, 5, 6, 7, 
+## See also
+[printer :: print](https://github.com/HaxyM/crap/wiki/printer::print)
