@@ -10,7 +10,7 @@ template <class Type, Type ... Values> struct valueList
 };
 ```
 ***
-Member type of `valuList`. Give access from collection present at possition `N`. Passing `N` larger than or equal to `size` (see [valueList :: size](https://github.com/HaxyM/crap/wiki/valueList::size)) will cause compilation error `Index out of range.`.
+Member type of `valueList`. Gives access to element from collection present at possition `N`. Passing `N` larger than or equal to `size` (see [valueList :: size](https://github.com/HaxyM/crap/wiki/valueList::size)) will cause compilation error `Index out of range.`.
 ## Template parameters
 * `N` - possition of element to access. If `N` is larger than or equal to `size` (see [valueList :: size](https://github.com/HaxyM/crap/wiki/valueList::size)) compilation error `Index out of range.` will appear.
 ***
