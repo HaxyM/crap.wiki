@@ -16,7 +16,7 @@ Member type of `valuList`. Give access from collection present at possition `N`.
 ***
 ## Layout
 ### Memeber constants
-* `value` - value stored at passed possition (see template parameter `N`).
+* `value` - value stored at passed possition (see `N` in [Template parameters](https://github.com/HaxyM/crap/wiki/valueList::At(struct)#template-parameters) section).
 ## Usage example
 ```c++
 #include "utility/valuelist.h"
