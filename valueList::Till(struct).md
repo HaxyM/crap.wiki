@@ -37,6 +37,7 @@ int main()
 ```
 ### Possilbe output
 > 0, 1, 2, 42, 4, 
+>
 > false
 ## See also
 * [valueList](https://github.com/HaxyM/crap/wiki/valueList)
