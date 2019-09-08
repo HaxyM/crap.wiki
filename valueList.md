@@ -17,10 +17,10 @@ Basic structure storing and operating on `Values...` of type `Type`.
 ### Member types
 * `At` - give random access to elements stored in collection (for details see [valueList :: At](https://github.com/HaxyM/crap/wiki/valueList::At(struct))).
 * `Till` - creates subcollection of elements since begining till passed point (for details see [valueList :: Till](https://github.com/HaxyM/crap/wiki/valueList::Till(struct))).
-* `Since` - creates subset of collection since passed point till end.
-* `copy` - copies whole collection to passed container.
+* `Since` - creates subset of collection since passed point till end (for details see [valueList :: Since](https://github.com/HaxyM/crap/wiki/valueList::Since(struct))).
+* `copy` - copies whole collection to passed container (for details see [valueList :: copy](https://github.com/HaxyM/crap/wiki/valueList::copy)).
 * `till` - copies subset of collection since begining till passed point into passed container (for details see [valueList :: till](https://github.com/HaxyM/crap/wiki/valueList::till)).
-* `since` - copies subset of collection since passed point into passed container.
+* `since` - copies subset of collection since passed point into passed container (for details see [valueList :: since](https://github.com/HaxyM/crap/wiki/valueList::since)).
 ## Usage example
 ```c++
 #include "utility/printer.h"
