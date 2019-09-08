@@ -11,7 +11,7 @@ template <class Type, Type ... Values> struct valueList
 };
 ```
 ***
-Member type of `valueList`. Passes into `Container` subset of collection since `N`-th element till end (**including** `N`-th element). If `N` is `size` (see [valueList :: size](https://github.com/HaxyM/crap/wiki/valueList::size)) then empty collection is passed into `Container`. If `N` is larger than `size` (see [valueList :: size](https://github.com/HaxyM/crap/wiki/valueList::size)) compiler error `Index out of range.` will appear. Passing `N` equal to 0 is equivalent to call `copy` (see [valueList :: copy](https://github.com/HaxyM/crap/wiki/valueList::copy)) with `Container`.
+Member type of `valueList`. Passes into `Container` subcollection of elements since `N`-th element till end (**including** `N`-th element). If `N` is `size` (see [valueList :: size](https://github.com/HaxyM/crap/wiki/valueList::size)) then empty collection is passed into `Container`. If `N` is larger than `size` (see [valueList :: size](https://github.com/HaxyM/crap/wiki/valueList::size)) compiler error `Index out of range.` will appear. Passing `N` equal to 0 is equivalent to call `copy` (see [valueList :: copy](https://github.com/HaxyM/crap/wiki/valueList::copy)) with `Container`.
 ## Template parameters
 * `N` - possition of first copied element. Marks beginning of subcollection.
 * `Container` - [value container](https://github.com/HaxyM/crap/wiki/valueContainer) to copy subcollection elements into. If none is given, default one is `valueList` holding values of type `Type` (see [valueList](https://github.com/HaxyM/crap/wiki/valueList) and [valueListForType](https://github.com/HaxyM/crap/wiki/valueListForType)).
