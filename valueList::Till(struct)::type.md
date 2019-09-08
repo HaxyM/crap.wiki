@@ -1,4 +1,4 @@
-# crap :: valuList <Type, Values...> :: template Till <N> :: type
+# crap :: valuList <Type, Values...> :: template Till \<N> :: type
 Defined in "utility/valuelist.h"
 ***
 ```c++
