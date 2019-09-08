@@ -10,7 +10,7 @@ template <class Type, Type ... Values> struct valueListForType
 };
 ```
 ***
-Container (see [contaner](https://github.com/HaxyM/crap/wiki/container)) creating `valueList` (see [valueList](https://github.com/HaxyM/crap/wiki/valueList)) collection storing values passed as `Values...`.
+Container (see [value contaner](https://github.com/HaxyM/crap/wiki/container)) creating `valueList` (see [valueList](https://github.com/HaxyM/crap/wiki/valueList)) collection storing values passed as `Values...`.
 ## Template parameters
 * `Values...` - values of type `Type` (see [valueListForType](https://github.com/HaxyM/crap/wiki/valueListForType)) to be passed to `valueList` (see [valueList](https://github.com/HaxyM/crap/wiki/valueList)) being created.
 ## Usage example
