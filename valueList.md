@@ -16,7 +16,7 @@ Basic structure storing and operating on `Values...` of type `Type`.
 * `at` - value stored at passed position (for details see [valueList :: at](https://github.com/HaxyM/crap/wiki/valueList::at)). **Avaliable since C++14 language version.**
 ### Member types
 * `At` - give random access to elements stored in collection (for details see [valueList :: At](https://github.com/HaxyM/crap/wiki/valueList::At(struct))).
-* `Till` - creates subset of collection since begining till passed point (for details see [valueList :: Till](https://github.com/HaxyM/crap/wiki/valueList::Till(struct))).
+* `Till` - creates subcollection of elements since begining till passed point (for details see [valueList :: Till](https://github.com/HaxyM/crap/wiki/valueList::Till(struct))).
 * `Since` - creates subset of collection since passed point till end.
 * `copy` - copies whole collection to passed container.
 * `till` - copies subset of collection since begining till passed point into passed container (for details see [valueList :: till](https://github.com/HaxyM/crap/wiki/valueList::till)).
