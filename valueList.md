@@ -37,6 +37,7 @@ int main()
 ### Possible output
 > 0, 1, 2, 3, 4, 5, 6, 7, 
 ## See also
+* [valueListForType](https://github.com/HaxyM/crap/wiki/valueListForType)
 * [printer :: print](https://github.com/HaxyM/crap/wiki/printer::print)
 * [valueList :: at](https://github.com/HaxyM/crap/wiki/valueList::at)
 * [valueList :: size](https://github.com/HaxyM/crap/wiki/valueList::size)
