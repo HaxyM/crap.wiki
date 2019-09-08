@@ -5,7 +5,7 @@ Defined in "utility/valuelistfortype.h"
 template <class Type, Type ... Values> struct valueListForType
 {
  /*...*/
- tempate <Type ... Values> using type = valueList<Type, Values...>;
+ template <Type ... Values> using type = valueList<Type, Values...>;
  /*...*/
 };
 ```
