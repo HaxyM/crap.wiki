@@ -15,7 +15,7 @@ Member type of `valueList` (see [valueList](https://github.com/HaxyM/crap/wiki/v
 * `N` - position of first element not present in subset. Equivalent to numer of first elements creating subset. Marks end of subset.
 ## Layout
 ### Member types
-* `type` - source (see [source](https://github.com/HaxyM/crap/wiki/source)) for subset being created (for details see [valueList::Till::type](https://github.com/HaxyM/crap/wiki/valueList::Till(struct)::type)).
+* `type` - source (see [value source](https://github.com/HaxyM/crap/wiki/valueSource)) for subset being created (for details see [valueList::Till::type](https://github.com/HaxyM/crap/wiki/valueList::Till(struct)::type)).
 ## Usage example
 ```c++
 #include "utility/valuelist.h"
