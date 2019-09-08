@@ -21,7 +21,7 @@ Member type of `valueList` (see [valueList](https://github.com/HaxyM/crap/wiki/v
 #include "utility/valuelist.h"
 #include "utility/printer.h"
 
-#icnlude "algorithm/issortedfortype.h"
+#include "algorithm/issortedfortype.h"
 
 #include <iostream>
 
