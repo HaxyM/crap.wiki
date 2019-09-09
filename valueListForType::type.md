@@ -1,8 +1,8 @@
 # crap :: valueListForType \<Type> :: type
-Defined in "utility/valuelistfortype.h"
+Defined in "utility/valuelistfortype.h".
 ***
 ```c++
-template <class Type, Type ... Values> struct valueListForType
+template <class Type> struct valueListForType
 {
  /*...*/
  template <Type ... Values> using type = valueList<Type, Values...>;
