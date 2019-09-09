@@ -11,7 +11,7 @@ Creates `valueList` in for simple to be passed as template argument.
 ***
 ## Layout
 ### Member types
-* `type` - creates `valueList` containing passed values.
+* `type` - [value container](https://github.com/HaxyM/crap/wiki/valueContainer) accepting values of type `Type`. Creates `valueList` containing passed values (for details see [valueListForType :: type](https://github.com/HaxyM/crap/wiki/valueListForType::type)).
 ## Usage example
 ```c++
 #include "utility/printer.h"
@@ -30,3 +30,4 @@ int main()
 > 0, 1, 2, 3, 4, 5, 6, 7,
 ## See also
 * [valueList](https://github.com/HaxyM/crap/wiki/valueList)
+* [valueListForType :: type](https://github.com/HaxyM/crap/wiki/valueListForType::type)
