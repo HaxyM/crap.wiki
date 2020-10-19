@@ -14,6 +14,7 @@ Creates `isSortedValue` (see [isSortedValue](https://github.com/HaxyM/crap/wiki/
 ## Layout
 ### Member types
 * `type` - [value container](https://github.com/HaxyM/crap/wiki/valueContainer) accepting values of type `Type`. Creates `isSortedValue` containing passed values (for details see [isSortedForType :: type](https://github.com/HaxyM/crap/wiki/isSortedForType::type)).
+* `values` - [value container](https://github.com/HaxyM/crap/wiki/valueContainer) accepting values of type `Type`. Creates `isSortedValue` containing passed values (same as above) (for details see [isSortedForType :: values](https://github.com/HaxyM/crap/wiki/isSortedForType::values)).
 ## Usage example
 ```c++
 #include "utility/issortedfortype.h"
@@ -36,3 +37,4 @@ int main()
 * [isSortedValue](https://github.com/HaxyM/crap/wiki/isSortedValue)
 * [comparatorsForType](https://github.com/HaxyM/crap/wiki/comparatorsForType)
 * [isSortedForType :: type](https://github.com/HaxyM/crap/wiki/isSortedForType::type)
+* [isSortedForType :: values](https://github.com/HaxyM/crap/wiki/isSortedForType::values)
