@@ -30,7 +30,6 @@ int main()
  static_assert(!(test4 :: value), "test4 should not be sorted in descending order.");
  return 0;
 }
-}
 ```
 
 ## See also
