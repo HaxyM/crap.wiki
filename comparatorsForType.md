@@ -6,7 +6,7 @@ template <class Type>
 struct comparatorsForType;
 ```
 ***
-Creates `equalToValue` (see [equalToValue](https://github.com/HaxyM/crap/wiki/equatToValue)), `greaterEqualValue` (see [greaterEqualValue](https://github.com/HaxyM/crap/wiki/greaterEqualValue)), `greaterValue` (see [greaterValue](https://github.com/HaxyM/crap/wiki/greaterValue)), `lessEqualValue` (see [lessEqualValue](https://github.com/HaxyM/crap/wiki/lessEqualValue)) and `lessValue` (see [lessValue](https://github.com/HaxyM/crap/wiki/lessValue)) and `notEqualToValue` (see [notEqualToValue](https://github.com/HaxyM/crap/wiki/notEqualToValue)) acting on type `Type`. Allows for `equalToValue`, `greaterEqualValue`, `greaterValue`, `lessEqualValue`, `lessValue` and `notEqualToValue` to act as [binary value operator](https://github.com/HaxyM/crap/wiki/binaryValueContainer).
+Creates `equalToValue` (see [equalToValue](https://github.com/HaxyM/crap/wiki/equatToValue)), `greaterEqualValue` (see [greaterEqualValue](https://github.com/HaxyM/crap/wiki/greaterEqualValue)), `greaterValue` (see [greaterValue](https://github.com/HaxyM/crap/wiki/greaterValue)), `lessEqualValue` (see [lessEqualValue](https://github.com/HaxyM/crap/wiki/lessEqualValue)) and `lessValue` (see [lessValue](https://github.com/HaxyM/crap/wiki/lessValue)) and `notEqualToValue` (see [notEqualToValue](https://github.com/HaxyM/crap/wiki/notEqualToValue)) acting on type `Type`. Allows for `equalToValue`, `greaterEqualValue`, `greaterValue`, `lessEqualValue`, `lessValue` and `notEqualToValue` to act as [binary value operator](https://github.com/HaxyM/crap/wiki/binaryValueOperator).
 ## Template parameters
 * `Type` - type of values to operate on.
 ***
