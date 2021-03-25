@@ -12,7 +12,7 @@ struct comparatorsForType
 };
 ```
 ***
-Creates `equalToValue` (see [lessValue](https://github.com/HaxyM/crap/wiki/equalToValue)) acting on type `Type`. Allows for `equalToValue` to act as [binary value operator](https://github.com/HaxyM/crap/wiki/binaryValueOperator).
+Creates `equalToValue` (see [equalToValue](https://github.com/HaxyM/crap/wiki/equalToValue)) acting on type `Type`. Allows for `equalToValue` to act as [binary value operator](https://github.com/HaxyM/crap/wiki/binaryValueOperator).
 ## Template parameters
 * `Value1` - value to be compared equal against `Value2`.
 * `Value2` - value with which `Value1` is compared.
