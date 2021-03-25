@@ -31,8 +31,8 @@ int main()
  using test3 = typename crap :: comparatorsForType <unsigned int> :: template NotEqualTo<42u, 42u>;
 
  static_assert(test1 :: value, "test1: 42 should be unequal to 101.");
- static_assert(test2 :: value, "test2: 101 sould be unequal to 42.");
- static_assert(!(test3 :: value), "test3: 42 sould not be unequal to 42.");
+ static_assert(test2 :: value, "test2: 101 should be unequal to 42.");
+ static_assert(!(test3 :: value), "test3: 42 should not be unequal to 42.");
  return 0;
 }
 ```
