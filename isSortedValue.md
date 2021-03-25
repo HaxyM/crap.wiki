@@ -17,7 +17,7 @@ Checks if passed `Values...` are sorted according to passed `Comparator`.
 * `value` - true if `Values...` are sorted according to passed `Comparator`. False if not.
 ## Usage example
 ```c++
-#include "utility/issortedvalue.h"
+#include "algorithm/issortedvalue.h"
 #include "functional/comparatorsfortype.h"
 
 int main()
