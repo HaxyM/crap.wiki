@@ -17,6 +17,9 @@ Creates `notEqualToValue` (see [notEqualToValue](https://github.com/HaxyM/crap/w
 * `Value1` - value to be compared unequal against `Value2`.
 * `Value2` - value with which `Value1` is compared.
 ***
+## Layout
+### Member constants
+* `value` - true if `Value1` compares unequal to `Value2`. False if not.
 ## Usage example
 ```c++
 #include "functional/comparatorsfortype.h"
