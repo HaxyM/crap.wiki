@@ -1,4 +1,4 @@
-# crap :: isSortedForType <Type, template <Type...> class> :: type
+# crap :: isSortedForType <Type, template <Type,Type> class> :: type
 Definded in "algorithm/issortedfortype.h".
 ***
 ```c++
