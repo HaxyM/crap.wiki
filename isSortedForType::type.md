@@ -11,7 +11,7 @@ template <class Type, template <Type, Type> class Operator> struct isSortedForTy
 };
 ```
 ***
-Member type of `isSortedForType`. Allows for `isSortedValue` to act like container (see [value container](https://github.com/HaxyM/crap/wiki/valueContainer)). Passes `Values...` into `isSortedValue` with type (`Type`) and comparing operator (`Operator`) specified by `isSortedForType` nesting it.
+Member type of `isSortedForType` (see [isSortedForType](https://github.com/HaxyM/crap/wiki/isSortedForType)). Allows for `isSortedValue` (see [isSortedValue](https://github.com/HaxyM/crap/wiki/isSortedValue)) to act like container (see [value container](https://github.com/HaxyM/crap/wiki/valueContainer)). Passes `Values...` into `isSortedValue` with type (`Type`) and comparing operator (`Operator`) specified by `isSortedForType` nesting it.
 ## Template parameters
 * `Values...` - values of type `Type` to be checked if sorted acording to comparing operator `Operator`.
 ## Usage example
@@ -34,5 +34,6 @@ int main()
 
 ## See also
 * [isSortedValue](https://github.com/HaxyM/crap/wiki/isSortedValue)
+* [isSortedForType](https://github.com/HaxyM/crap/wiki/isSortedForType)
 * [comparatorsForType](https://github.com/HaxyM/crap/wiki/comparatorsForType)
 * [comparatorsForType :: Greater](https://github.com/HaxyM/crap/wiki/comparatorsForType::Greater)
