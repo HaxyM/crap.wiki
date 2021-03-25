@@ -31,8 +31,8 @@ int main()
  using test3 = typename crap :: comparatorsForType <unsigned int> :: template Greater<42u, 42u>;
 
  static_assert(!(test1 :: value), "test1: 42 should not be greater than 101.");
- static_assert(test2 :: value, "test2: 101 sould be greater than 42.");
- static_assert(!(test3 :: value), "test3: 42 sould not be greater than 42.");
+ static_assert(test2 :: value, "test2: 101 should be greater than 42.");
+ static_assert(!(test3 :: value), "test3: 42 should not be greater than 42.");
  return 0;
 }
 ```
