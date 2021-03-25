@@ -5,8 +5,10 @@ Defined in "functional/comparatorsfortype.h".
 template <class Type>
 struct comparatorsForType
 {
+ /*...*/
  template <Type Value1, Type Value2>
  using Less = lessValue<Type, Value1, Value2>;
+ /*...*/
 };
 ```
 ***
