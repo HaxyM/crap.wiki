@@ -1,0 +1,38 @@
+# crap :: containersForType :: NotEqualTo
+Defined in "functional/comparatorsfortype.h".
+***
+```c++
+template <class Type>
+struct comparatorsForType
+{
+ /*...*/
+ template <Type Value1, Type Value2>
+ using NotEqualTo = notEqualToValue<Type, Value1, Value2>;
+ /*...*/
+};
+```
+***
+Creates `notEqualToValue` (see [notEqualToValue](https://github.com/HaxyM/crap/wiki/notEqualToValue)) acting on type `Type`. Allows for `notEqualToValue` to act as [binary value operator](https://github.com/HaxyM/crap/wiki/binaryValueOperator).
+## Template parameters
+* `Value1` - value to be compared unequal against `Value2`.
+* `Value2` - value with which `Value1` is compared.
+***
+## Usage example
+```c++
+#include "functional/comparatorsfortype.h"
+
+int main()
+{
+ using test1 = typename crap :: comparatorsForType <unsigned int> :: template NotEqualTo<42u, 101u>;
+ using test2 = typename crap :: comparatorsForType <unsigned int> :: template NotEqualTo<101u, 42u>;
+ using test3 = typename crap :: comparatorsForType <unsigned int> :: template NotEqualTo<42u, 42u>;
+
+ static_assert(test1 :: value, "test1: 42 should be unequal to 101.");
+ static_assert(test2 :: value, "test2: 101 sould be unequal to 42.");
+ static_assert(!(test3 :: value), "test3: 42 sould not be unequal to 42.");
+ return 0;
+}
+```
+## See also
+* [notEqualToValue](https://github.com/HaxyM/crap/wiki/notEqualToValue)
+* [comparatorsForType](https://github.com/HaxyM/crap/wiki/comparatorsForType)
