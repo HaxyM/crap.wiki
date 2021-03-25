@@ -35,5 +35,6 @@ int main()
 ## See also
 * [isSortedValue](https://github.com/HaxyM/crap/wiki/isSortedValue)
 * [isSortedForType](https://github.com/HaxyM/crap/wiki/isSortedForType)
+* [isSortedForType :: values](https://github.com/HaxyM/crap/wiki/isSortedForType::values)
 * [comparatorsForType](https://github.com/HaxyM/crap/wiki/comparatorsForType)
 * [comparatorsForType :: Greater](https://github.com/HaxyM/crap/wiki/comparatorsForType::Greater)
