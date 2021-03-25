@@ -17,6 +17,9 @@ Creates `lessValue` (see [lessValue](https://github.com/HaxyM/crap/wiki/lessValu
 * `Value1` - value to be compared less against `Value2`.
 * `Value2` - value with which `Value1` is compared.
 ***
+## Layout
+### Member constants
+* `value` - true if `Value1` compares less to `Value2`. False if not.
 ## Usage example
 ```c++
 #include "functional/comparatorsfortype.h"
