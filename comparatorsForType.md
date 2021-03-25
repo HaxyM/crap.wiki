@@ -6,7 +6,7 @@ template <class Type>
 struct comparatorsForType;
 ```
 ***
-Creates `equalToValue` (see [equalToValue](https://github.com/HaxyM/crap/wiki/equatToValue)), `greaterEqualValue` (see [greaterEqualValue](https://github.com/HaxyM/crap/wiki/greaterEqualValue)), `greaterValue` (see [greaterValue](https://github.com/HaxyM/crap/wiki/greaterValue)), `lessEqualValue` (see [lessEqualValue](https://github.com/HaxyM/crap/wiki/lessEqualValue)) and `lessValue` (see [lessValue](https://github.com/HaxyM/crap/wiki/lessValue)) and `notEqualToValue` (see [notEqualToValue](https://github.com/HaxyM/crap/wiki/notEqualToValue)). Allows for `equalToValue`, `greaterEqualValue`, `greaterValue`, `lessEqualValue`, `lessValue` and `notEqualToValue` to act as [binary value operator](https://github.com/HaxyM/crap/wiki/binaryValueContainer).
+Creates `equalToValue` (see [equalToValue](https://github.com/HaxyM/crap/wiki/equatToValue)), `greaterEqualValue` (see [greaterEqualValue](https://github.com/HaxyM/crap/wiki/greaterEqualValue)), `greaterValue` (see [greaterValue](https://github.com/HaxyM/crap/wiki/greaterValue)), `lessEqualValue` (see [lessEqualValue](https://github.com/HaxyM/crap/wiki/lessEqualValue)) and `lessValue` (see [lessValue](https://github.com/HaxyM/crap/wiki/lessValue)) and `notEqualToValue` (see [notEqualToValue](https://github.com/HaxyM/crap/wiki/notEqualToValue)) acting on type `Type`. Allows for `equalToValue`, `greaterEqualValue`, `greaterValue`, `lessEqualValue`, `lessValue` and `notEqualToValue` to act as [binary value operator](https://github.com/HaxyM/crap/wiki/binaryValueContainer).
 ## Template parameters
 * `Type` - type of values to operate on.
 ***
@@ -35,8 +35,8 @@ int main()
  static_assert(test2 :: value, "test2: 101 sould be greater than 42.");
  static_assert(test3 :: value, "test3: 42 sould be greater than or equal to 42.");
  static_assert(test4 :: value, "test4: 42 should be less than 101.");
- static_assert(test5 :: value, "test4: 42 should be less than or equal to 42.");
- static_assert(test6 :: value, "test4: 101 should not be equal to 42.");
+ static_assert(test5 :: value, "test5: 42 should be less than or equal to 42.");
+ static_assert(test6 :: value, "test6: 101 should not be equal to 42.");
  return 0;
 }
 ```
