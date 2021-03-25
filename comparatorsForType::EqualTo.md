@@ -17,6 +17,9 @@ Creates `equalToValue` (see [equalToValue](https://github.com/HaxyM/crap/wiki/eq
 * `Value1` - value to be compared equal against `Value2`.
 * `Value2` - value with which `Value1` is compared.
 ***
+## Layout
+### Member constants
+* `value` - true if `Value1` compares equal to `Value2`. False if not.
 ## Usage example
 ```c++
 #include "functional/comparatorsfortype.h"
