@@ -27,3 +27,5 @@ int main()
  return 0;
 }
 ```
+## See also
+* [comparatorsForType](https://github.com/HaxyM/crap/wiki/comparatorsForType)
