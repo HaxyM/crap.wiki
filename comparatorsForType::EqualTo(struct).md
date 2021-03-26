@@ -32,7 +32,7 @@ int main()
 
  static_assert(!(test1 :: value), "test1: 42 should not be equal to 101.");
  static_assert(!(test2 :: value), "test2: 101 should not be equal to 42.");
- static_assert(test3 :: value, "test3: 42 hsould be equal to 42.");
+ static_assert(test3 :: value, "test3: 42 should be equal to 42.");
  return 0;
 }
 ```
