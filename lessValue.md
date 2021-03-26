@@ -23,7 +23,7 @@ Compares if `Value1` is less than `Value2`. Both values of type `Type`.
 
 int main()
 {
- static_assert(lessValue<unsigned int, 42u, 101u>{}, "42 should be less than 101");
+ static_assert(crap :: lessValue<unsigned int, 42u, 101u>{}, "42 should be less than 101");
  return 0;
 }
 ```
