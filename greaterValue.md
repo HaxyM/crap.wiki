@@ -1,4 +1,4 @@
-# crap :: lessValue
+# crap :: greaterValue
 Defined in "functional/greatervalue.h"
 ***
 `template <class Type, Type Value1, Type Value2> struct greaterValue;`
