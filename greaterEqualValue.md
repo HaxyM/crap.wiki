@@ -29,4 +29,9 @@ int main()
 }
 ```
 ## See also
+* [equalToValue](https://github.com/HaxyM/crap/wiki/equalToValue)
+* [greaterValue](https://github.com/HaxyM/crap/wiki/greaterValue)
+* [lessValue](https://github.com/HaxyM/crap/wiki/lessValue)
+* [lessEqualValue](https://github.com/HaxyM/crap/wiki/lessEqualValue)
+* [notEqualToValue](https://github.com/HaxyM/crap/wiki/notEqualToValue)
 * [comparatorsForType](https://github.com/HaxyM/crap/wiki/comparatorsForType)
