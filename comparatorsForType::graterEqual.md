@@ -34,5 +34,5 @@ int main()
 }
 ```
 ## See also
-* [greaterValue](https://github.com/HaxyM/crap/wiki/greaterValue)
+* [greaterEqualValue](https://github.com/HaxyM/crap/wiki/greaterEqualValue)
 * [comparatorsForType](https://github.com/HaxyM/crap/wiki/comparatorsForType)
