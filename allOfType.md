@@ -29,3 +29,9 @@ template <class ... FieldTypes> class MyAwsomeTuple
  /*Some more code.*/
 };
 ```
+## See also
+* [allOfValue](https://github.com/HaxyM/crap/wiki/allOfValue)
+* [anyOfType](https://github.com/HaxyM/crap/wiki/anyOfType)
+* [anyOfValue](https://github.com/HaxyM/crap/wiki/anyOfValue)
+* [noneOfType](https://github.com/HaxyM/crap/wiki/noneOfType)
+* [noneOfValue](https://github.com/HaxyM/crap/wiki/noneOfValue)
