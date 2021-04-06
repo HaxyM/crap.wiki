@@ -1,4 +1,4 @@
-# crap :: containersForType :: EqualTo
+# crap :: comparatorsForType :: EqualTo
 Defined in "functional/comparatorsfortype.h".
 ***
 ```c++
