@@ -1,4 +1,4 @@
-# crap :: containersForType :: notEqualTo
+# crap :: comparatorsForType :: notEqualTo
 Defined in "functional/comparatorsfortype.h".
 ***
 ```c++
