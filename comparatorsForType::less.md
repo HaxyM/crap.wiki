@@ -1,4 +1,4 @@
-# crap :: containersForType :: less
+# crap :: comparatorsForType :: less
 Defined in "functional/comparatorsfortype.h".
 ***
 ```c++
