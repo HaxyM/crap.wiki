@@ -1,4 +1,4 @@
-# crap :: containersForType :: Greater
+# crap :: comparatorsForType :: Greater
 Defined in "functional/comparatorsfortype.h".
 ***
 ```c++
