@@ -12,12 +12,12 @@ Creates `equalToValue` (see [equalToValue](https://github.com/HaxyM/crap/wiki/eq
 ***
 ## Layout
 ### Member types
-* `EqualTo` - [equalToValue](https://github.com/HaxyM/crap/wiki/equalToValue) accepting two values of type `Type`. Creates `equalToValue` comparing passed values (for details see [comparatorsForType :: EqualTo](https://github.com/HaxyM/crap/wiki/comparatorsForType::EqualTo)).
-* `Grater` - [greaterValue](https://github.com/HaxyM/crap/wiki/greaterValue) accepting two values of type `Type`. Creates `greaterValue` comparing passed values (for details see [comparatorsForType :: Greater](https://github.com/HaxyM/crap/wiki/comparatorsForType::Greater)).
-* `GraterEqual` - [greaterEqualValue](https://github.com/HaxyM/crap/wiki/greaterEqualValue) accepting two values of type `Type`. Creates `greaterEqualValue` comparing passed values (for details see [comparatorsForType :: GreaterEqual](https://github.com/HaxyM/crap/wiki/comparatorsForType::GreaterEqual)).
-* `Less` - [lessValue](https://github.com/HaxyM/crap/wiki/lessValue) accepting two values of type `Type`. Creates `lessValue` comparing passed values (for details see [comparatorsForType :: Less](https://github.com/HaxyM/crap/wiki/comparatorsForType::Less)).
-* `LessEqual` - [lessEqualValue](https://github.com/HaxyM/crap/wiki/lessEqualValue) accepting two values of type `Type`. Creates `lessEqualValue` comparing passed values (for details see [comparatorsForType :: LessEqual](https://github.com/HaxyM/crap/wiki/comparatorsForType::LessEqual)).
-* `NotEqualTo` - [notEqualToValue](https://github.com/HaxyM/crap/wiki/notEqualToValue) accepting two values of type `Type`. Creates `notEqualToValue` comparing passed values (for details see [comparatorsForType :: NotEqualTo](https://github.com/HaxyM/crap/wiki/comparatorsForType::NotEqualTo)).
+* `EqualTo` - [equalToValue](https://github.com/HaxyM/crap/wiki/equalToValue) accepting two values of type `Type`. Creates `equalToValue` comparing passed values (for details see [comparatorsForType :: EqualTo](https://github.com/HaxyM/crap/wiki/comparatorsForType::EqualTo(struct))).
+* `Grater` - [greaterValue](https://github.com/HaxyM/crap/wiki/greaterValue) accepting two values of type `Type`. Creates `greaterValue` comparing passed values (for details see [comparatorsForType :: Greater](https://github.com/HaxyM/crap/wiki/comparatorsForType::Greater(struct))).
+* `GraterEqual` - [greaterEqualValue](https://github.com/HaxyM/crap/wiki/greaterEqualValue) accepting two values of type `Type`. Creates `greaterEqualValue` comparing passed values (for details see [comparatorsForType :: GreaterEqual](https://github.com/HaxyM/crap/wiki/comparatorsForType::GreaterEqual(struct))).
+* `Less` - [lessValue](https://github.com/HaxyM/crap/wiki/lessValue) accepting two values of type `Type`. Creates `lessValue` comparing passed values (for details see [comparatorsForType :: Less](https://github.com/HaxyM/crap/wiki/comparatorsForType::Less(struct))).
+* `LessEqual` - [lessEqualValue](https://github.com/HaxyM/crap/wiki/lessEqualValue) accepting two values of type `Type`. Creates `lessEqualValue` comparing passed values (for details see [comparatorsForType :: LessEqual](https://github.com/HaxyM/crap/wiki/comparatorsForType::LessEqual(struct))).
+* `NotEqualTo` - [notEqualToValue](https://github.com/HaxyM/crap/wiki/notEqualToValue) accepting two values of type `Type`. Creates `notEqualToValue` comparing passed values (for details see [comparatorsForType :: NotEqualTo](https://github.com/HaxyM/crap/wiki/comparatorsForType::NotEqualTo(struct))).
 ## Usage example
 ```c++
 #include "functional/comparatorsfortype.h"
