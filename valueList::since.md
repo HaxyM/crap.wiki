@@ -26,7 +26,7 @@ Member type of `valueList`. Passes into `Container` subcollection of elements si
 
 int main()
 {
- using whileCollection = crap :: valueList<unsigned int, 0u, 1u, 2u, 42u, 4u, 5u, 6u, 7u>;
+ using wholeCollection = crap :: valueList<unsigned int, 0u, 1u, 2u, 42u, 4u, 5u, 6u, 7u>;
  using test1 = typename wholeCollection :: template since<3u>;
  using test2 = typename wholeCollection :: template since<3u, crap :: isSortedForType <unsigned int> :: template type>;
  crap :: printer :: print(std :: cout, ", ", test1{});
