@@ -1,0 +1,39 @@
+# crap :: isPermutationType
+Defined in "algorithm/ispermutationtype.h"
+***
+```c++
+template <template <class, class> class Operator, class ... Types1> struct isPermutationType
+{
+ /*...*/
+ template <class ... Types2> struct with;
+ /*...*/
+};
+```
+***
+Nested in `isPermutationType` (for details see [isPermutationType](https://github.com/HaxyM/crap/wiki/isPermutation)). Checks if passed `Types1...` (by `isPartitionType` nesting type - for details see [isPermutationType - Template parameters](https://github.com/HaxyM/crap/wiki/isPermutation#template-parameters) section) are (according to comparing for equality `Operator` passed by `isPartitionType` nesting type - for detials see [isPermutationType - Template parameters](https://github.com/HaxyM/crap/wiki/isPermutation#template-parameters) section) premutation of other `Types2...`.
+## Template parameters
+* `Types2...` - types to be checked if are forming a permutation of `Types1...` (for details see [isPermutationType - Template parameters](https://github.com/HaxyM/crap/wiki/isPermutation#template-parameters) section) with equality defined by `Operator` (for details see [isPermutationType - Template parameters](https://github.com/HaxyM/crap/wiki/isPermutation#template-parameters) section) binary comparator.
+***
+## Layout
+### Memeber constants
+* `value` - true if `Types1...` is permutation of `Types2...` where equality is defined by `Operator` (see `Operator` in [isPermutationType - Template parameters](https://github.com/HaxyM/crap/wiki/isPermutation#template-parameters) section) binary comparator. False if not.
+## Usage example
+```c++
+#include "algorithm/ispermutationtype.h"
+
+template <class ... Types> class myVariant
+{
+ /*...*/
+ template <class ... OtherTypes,
+ std :: enable_if_t<crap :: isPermutationType <std :: is_same, Types...> :: template with<OtherTypes...>(), void*> = nullptr>
+ myVariant(const myVariant<OtherTypes...>&); //Allow copying from other variants if their types form permutation of this one.
+ /*...*/
+};
+```
+
+## See also
+* [isPermutationValue](https://github.com/HaxyM/crap/wiki/isPermutationValue)
+* [isPermutationValue :: with](https://github.com/HaxyM/crap/wiki/isPermutationValue::with)
+* [isPermutationType](https://github.com/HaxyM/crap/wiki/isPermutationType)
+* [nextPermutationType](https://github.com/HaxyM/crap/wiki/nextPermutationType)
+* [prevPermutationType](https://github.com/HaxyM/crap/wiki/prevPermutationType)
