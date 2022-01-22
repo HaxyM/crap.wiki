@@ -1,6 +1,6 @@
 # crap :: allOfType
-Defined in "crap/algorithm.d/alloftype.h"\
-Defined in "crap/algorithm"
+Defined in "crap/algorithm.d/alloftype.h".\
+Defined in "crap/algorithm".
 ***
 `template <template <class> class Operator, class ... Types> struct allOfType;`
 
