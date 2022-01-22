@@ -1,5 +1,6 @@
 # crap :: comparatorsForType
-Defined in "functional/comparatorsfortype.h".
+Defined in "crap/functional.d/comparatorsfortype.h".\
+Defined in "crap/functional".
 ***
 ```c++
 template <class Type>
@@ -20,7 +21,7 @@ Creates `equalToValue` (see [equalToValue](https://github.com/HaxyM/crap/wiki/eq
 * `NotEqualTo` - [notEqualToValue](https://github.com/HaxyM/crap/wiki/notEqualToValue) accepting two values of type `Type`. Creates `notEqualToValue` comparing passed values (for details see [comparatorsForType :: NotEqualTo](https://github.com/HaxyM/crap/wiki/comparatorsForType::NotEqualTo(struct))).
 ## Usage example
 ```c++
-#include "functional/comparatorsfortype.h"
+#include <crap/functional.d/comparatorsfortype.h>
 
 int main()
 {
