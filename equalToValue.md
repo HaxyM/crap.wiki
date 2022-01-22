@@ -1,5 +1,6 @@
 # crap :: equalToValue
-Defined in "functional/equaltovalue.h"
+Defined in "crap/functional.d/equaltovalue.h".\
+Defined in "crap/functional".
 ***
 `template <class Type, Type Value1, Type Value2> struct equalToValue;`
 
@@ -19,7 +20,7 @@ Compares if `Value1` is equal to `Value2`. Both values of type `Type`.
 `constexpr operator value_type () const noexcept` - casts whole object to its `value_type` returning `value`.
 ## Usage example
 ```c++
-#include "functional/equaltovalue.h"
+#include <crap/functional.d/equaltovalue.h>
 
 int main()
 {
