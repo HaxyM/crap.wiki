@@ -1,5 +1,6 @@
 # crap :: comparatorsForType :: Less
-Defined in "functional/comparatorsfortype.h".
+Defined in "crap/functional.d/comparatorsfortype.h".\
+Defined in "crap/functional".
 ***
 ```c++
 template <class Type>
@@ -22,7 +23,7 @@ Creates `lessValue` (see [lessValue](https://github.com/HaxyM/crap/wiki/lessValu
 * `value` - true if `Value1` compares less to `Value2`. False if not.
 ## Usage example
 ```c++
-#include "functional/comparatorsfortype.h"
+#include <crap/functional.d/comparatorsfortype.h>
 
 int main()
 {
