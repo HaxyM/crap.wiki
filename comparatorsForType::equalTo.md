@@ -20,7 +20,7 @@ Member constant of `comaratorsForType`. Compares against equality passed values 
 ***
 ## Usage example
 ```c++
-#include "crap/functional.d/comparatorsfortype.h"
+#include <crap/functional.d/comparatorsfortype.h>
 
 int main()
 {
