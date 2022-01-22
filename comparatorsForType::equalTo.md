@@ -1,5 +1,6 @@
 # crap :: comparatorsForType :: equalTo
-Defined in "functional/comparatorsfortype.h".
+Defined in "crap/functional.d/comparatorsfortype.h".\
+Defined in "crap/functional".
 ***
 ```c++
 template <class Type>
@@ -19,7 +20,7 @@ Member constant of `comaratorsForType`. Compares against equality passed values 
 ***
 ## Usage example
 ```c++
-#include "functional/comparatorsfortype.h"
+#include "crap/functional.d/comparatorsfortype.h"
 
 int main()
 {
