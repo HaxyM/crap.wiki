@@ -1,5 +1,5 @@
 # crap :: greaterValue
-Defined in "crap/functional/greatervalue.h".\
+Defined in "crap/functional.d/greatervalue.h".\
 Defined in "crap/functional".
 ***
 `template <class Type, Type Value1, Type Value2> struct greaterValue;`
