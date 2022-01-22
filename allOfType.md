@@ -19,7 +19,7 @@ Forms logical conjunction of result of `Operator` acting on each of `Types`.
 `constexpr operator value_type () const noexcept` - casts whole object to its `value_type` returning `value`.
 ## Usage example
 ```c++
-#include "algorithm/allOfType.h"
+#include <crap/algorithm.d/allOfType.h>
 #include <type_traits>
 
 template <class ... FieldTypes> class MyAwsomeTuple
