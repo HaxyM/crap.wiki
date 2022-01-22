@@ -1,5 +1,6 @@
 # crap :: greaterEqualValue
-Defined in "functional/greaterequalvalue.h"
+Defined in "crap/functional.d/greaterequalvalue.h".\
+Defined in "crap/functional".
 ***
 `template <class Type, Type Value1, Type Value2> struct greaterEqualValue;`
 
@@ -19,7 +20,7 @@ Compares if `Value1` is greater than or equal to `Value2`. Both values of type `
 `constexpr operator value_type () const noexcept` - casts whole object to its `value_type` returning `value`.
 ## Usage example
 ```c++
-#include "functional/greaterequalvalue.h"
+#include <crap/functional.d/greaterequalvalue.h>
 
 int main()
 {
