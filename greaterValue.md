@@ -1,5 +1,6 @@
 # crap :: greaterValue
-Defined in "functional/greatervalue.h"
+Defined in "crap/functional/greatervalue.h".\
+Defined in "crap/functional".
 ***
 `template <class Type, Type Value1, Type Value2> struct greaterValue;`
 
@@ -19,7 +20,7 @@ Compares if `Value1` is greater than `Value2`. Both values of type `Type`.
 `constexpr operator value_type () const noexcept` - casts whole object to its `value_type` returning `value`.
 ## Usage example
 ```c++
-#include "functional/greatervalue.h"
+#include <crap/functional.d/greatervalue.h>
 
 int main()
 {
