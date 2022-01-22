@@ -1,5 +1,6 @@
 # crap :: comparatorsForType :: EqualTo
-Defined in "functional/comparatorsfortype.h".
+Defined in "crap/functional.d/comparatorsfortype.h".\
+Defined in "crap/functional".
 ***
 ```c++
 template <class Type>
@@ -22,7 +23,7 @@ Creates `equalToValue` (see [equalToValue](https://github.com/HaxyM/crap/wiki/eq
 * `value` - true if `Value1` compares equal to `Value2`. False if not.
 ## Usage example
 ```c++
-#include "functional/comparatorsfortype.h"
+#include <crap/functional.d/comparatorsfortype.h>
 
 int main()
 {
