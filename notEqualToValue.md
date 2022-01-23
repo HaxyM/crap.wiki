@@ -1,5 +1,6 @@
 # crap :: notEqualToValue
-Defined in "functional/notequaltovalue.h"
+Defined in "crap/functional.d/notequaltovalue.h".\
+Defined in "crap/functional".
 ***
 `template <class Type, Type Value1, Type Value2> struct notEqualToValue;`
 
@@ -19,7 +20,7 @@ Compares if `Value1` is unequal to `Value2`. Both values of type `Type`.
 `constexpr operator value_type () const noexcept` - casts whole object to its `value_type` returning `value`.
 ## Usage example
 ```c++
-#include "functional/notequaltovalue.h"
+#include <crap/functional.d/notequaltovalue.h>
 
 int main()
 {
