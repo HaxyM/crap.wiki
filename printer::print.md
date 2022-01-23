@@ -1,5 +1,6 @@
 # crap :: printer :: print
-Defined if "utility/printer.h"
+Defined in "crap/utility.d/printer.h".\
+Defined in "crap/utility".
 
 ***
 ```c++
@@ -19,8 +20,8 @@ Static member function of `printer` class. Prints to passed `stream` values stor
 Returns passed `stream`.
 ## Example usage
 ```c++
-#include "utility/valuelist.h"
-#include "utility/printer.h"
+#include <crap/utility.d/valuelist.h>
+#include <crap/utility.d/printer.h>
 
 #include <iostream>
 
