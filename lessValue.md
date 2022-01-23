@@ -1,5 +1,6 @@
 # crap :: lessValue
-Defined in "functional/lessvalue.h"
+Defined in "crap/functional.d/lessvalue.h".\
+Defined in "crap/functional".
 ***
 `template <class Type, Type Value1, Type Value2> struct lessValue;`
 
@@ -19,7 +20,7 @@ Compares if `Value1` is less than `Value2`. Both values of type `Type`.
 `constexpr operator value_type () const noexcept` - casts whole object to its `value_type` returning `value`.
 ## Usage example
 ```c++
-#include "functional/lessvalue.h"
+#include <crap/functional.d/lessvalue.h>
 
 int main()
 {
