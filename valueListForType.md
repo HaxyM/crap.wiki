@@ -1,5 +1,6 @@
 # crap :: valueListForType
-Defined in "utility/valuelistfortype.h"
+Defined in "crap/utility.d/valuelistfortype.h".\
+Defined in "crap/utility".
 ***
 ```c++
 template <class Type> struct valueListForType;
@@ -14,8 +15,8 @@ Creates `valueList` in for simple to be passed as template argument.
 * `type` - [value container](https://github.com/HaxyM/crap/wiki/valueContainer) accepting values of type `Type`. Creates `valueList` containing passed values (for details see [valueListForType :: type](https://github.com/HaxyM/crap/wiki/valueListForType::type)).
 ## Usage example
 ```c++
-#include "utility/printer.h"
-#include "utility/valuelistfortype.h"
+#include <crap/utility.d/printer.h>
+#include <crap/utility.d/valuelistfortype.h>
 
 #include <iostream>
 
