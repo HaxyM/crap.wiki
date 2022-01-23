@@ -31,9 +31,9 @@ template <class T, std :: size_t ... Dims> class MyAwsomeMultiArray
  /*Some more code.*/
 };
 ```
-## See also
-* [allOfType](https://github.com/HaxyM/crap/wiki/allOfType)
-* [allOfValue](https://github.com/HaxyM/crap/wiki/allOfValue)
-* [anyOfType](https://github.com/HaxyM/crap/wiki/anyOfType)
-* [anyOfValue](https://github.com/HaxyM/crap/wiki/anyOfValue)
-* [noneOfValue](https://github.com/HaxyM/crap/wiki/noneOfValue)
+## See also:
+* [allOfType](https://github.com/HaxyM/crap/wiki/allOfType),
+* [allOfValue](https://github.com/HaxyM/crap/wiki/allOfValue),
+* [anyOfType](https://github.com/HaxyM/crap/wiki/anyOfType),
+* [anyOfValue](https://github.com/HaxyM/crap/wiki/anyOfValue),
+* [noneOfType](https://github.com/HaxyM/crap/wiki/noneOfType).
