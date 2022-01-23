@@ -1,5 +1,6 @@
 # crap :: valuList <Type, Values...> :: template Till \<N> :: type
-Defined in "utility/valuelist.h"
+Defined in "crap/utility.d/valuelist.h".\
+Defined in "crap/utility".
 ***
 ```c++
 template <class Type, Type ... Values> template <std :: size_t N>
@@ -17,10 +18,10 @@ Member type of `valueList :: Till`. [Value source](https://github.com/HaxyM/crap
 * `Container` - [value container](https://github.com/HaxyM/crap/wiki/valueContainer) for created subcollection. In none passed, default if `valueList` for type `Type` (see [valueListForType](https://github.com/HaxyM/crap/wiki/valueListForType)).
 ## Usage example
 ```c++
-#include "utility/valuelist.h"
-#include "utility/printer.h"
+#include <crap/utility.d/valuelist.h>
+#include <crap/utility.d/printer.h>
 
-#include "algorithm/issortedfortype.h"
+#include <crap/algorithm.d/issortedfortype.h>
 
 #include <iostream>
 
