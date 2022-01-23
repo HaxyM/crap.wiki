@@ -1,5 +1,6 @@
 # crap :: noneOfType
-Defined in "algorithm/noneoftype.h"
+Defined in "crap/algorithm.d/noneoftype.h".\
+Defined in "crap/algorithm".
 ***
 `template <template <class> class Operator, class ... Types> struct noneOfType;`
 
@@ -18,7 +19,7 @@ Returns if none of `Types...` satisfies `Operator` acting on each of them.
 `constexpr operator value_type () const noexcept` - casts whole object to its `value_type` returning `value`.
 ## Usage example
 ```c++
-#include "algorithm/noneOfType.h"
+#include <crap/algorithm.d/noneOfType.h>
 #include <type_traits>
 
 template <class ... FieldTypes> class MyAwsomeTuple
