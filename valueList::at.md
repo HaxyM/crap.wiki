@@ -1,6 +1,7 @@
 # crap :: valueList <Type, Values...> :: at
 
-Defined in "utility/valuelist.h"
+Defined in "crap/utility.d/valuelist.h".\
+Defined in "crap/utility".
 ***
 ```c++
 template <class Type, Type ... Values> struct valueList
@@ -16,7 +17,7 @@ Member constant of valueList. Stores value from collection present at possition 
 * `N` - possition of element to access. If `N` is larger than or equal to `size` (see [valueList :: size](https://github.com/HaxyM/crap/wiki/valueList::size)) compilation error `Index out of range.` will appear.
 ## Usage example
 ```c++
-#include "utility/valuelist.h"
+#include <crap/utility.d/valuelist.h>
 
 #include <iostream>
 
