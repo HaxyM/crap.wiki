@@ -1,5 +1,6 @@
 # crap :: valueList <Type, Values...> :: copy
-Defined in "utility/valueList.h".
+Defined in "crap/utility.d/valueList.h".\
+Defined in "crap/utility".
 ***
 ```c++
 template <class Type, Type ... Values> struct valueList
@@ -16,9 +17,9 @@ template <class Type, Type ... Values> struct valueList
 * `Container` - [value container](https://github.com/HaxyM/crap/wiki/valueContainer) for collection elements to be passed. Default one is `valueList` for type `Type` (see [valueListForType](https://github.com/HaxyM/crap/wiki/valueListForType)).
 ## Usage example
 ```c++
-#include "utility/valuelist.h"
+#include <crap/utility.d/valuelist.h>
 
-#include "algorithm/issortedfortype.h"
+#include <crap/algorithm.d/issortedfortype.h>
 
 #include <iostream>
 
