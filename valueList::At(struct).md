@@ -1,5 +1,6 @@
 # crap :: valuList <Type, Values...> :: At
-Defined in "utility/valuelist.h"
+Defined in "crap/utility.d/valuelist.h".\
+Defined in "crap/utility".
 ***
 ```c++
 template <class Type, Type ... Values> struct valueList
@@ -19,7 +20,7 @@ Member type of `valueList`. Gives access to element from collection present at p
 * `value` - value stored at passed possition (see `N` in [Template parameters](https://github.com/HaxyM/crap/wiki/valueList::At(struct)#template-parameters) section).
 ## Usage example
 ```c++
-#include "utility/valuelist.h"
+#include <crap/utility.d/valuelist.h>
 
 #include <iostream>
 
