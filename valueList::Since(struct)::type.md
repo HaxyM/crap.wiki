@@ -1,4 +1,4 @@
-# crap :: valuList <Type, Values...> :: template Since <N> :: type
+# crap :: valuList <Type, Values...> :: template Since \<N> :: type
 Defined in "crap/utility.d/valuelist.h".\
 Defined in "crap/utility".
 ***
