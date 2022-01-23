@@ -1,5 +1,6 @@
 # crap :: isSortedForType <Type, template <Type,Type> class> :: type
-Definded in "algorithm/issortedfortype.h".
+Defined in "crap/algorithm.d/issortedfortype.h".\
+Defined in "crap/algorithm".
 ***
 ```c++
 template <class Type, template <Type, Type> class Operator> struct isSortedForType
@@ -16,7 +17,7 @@ Member type of `isSortedForType` (see [isSortedForType](https://github.com/HaxyM
 * `Values...` - values of type `Type` to be checked if sorted acording to comparing operator `Operator`.
 ## Usage example
 ```c++
-#include "algorithm/issortedfortype.h"
+#include <crap/algorithm.d/issortedfortype.h>
 
 int main()
 {
