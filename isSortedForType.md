@@ -1,5 +1,6 @@
 # crap :: isSortedForType
-Defined in "algorithm/issortedfortype.h".
+Defined in "crap/algorithm.d/issortedfortype.h".\
+Defined in "crap/algorithm".
 ***
 ```c++
 template <class Type, template <Type, Type> class Comparator = comparatorsForType <Type> :: template Less>
@@ -17,7 +18,7 @@ Creates `isSortedValue` (see [isSortedValue](https://github.com/HaxyM/crap/wiki/
 * `values` - [value container](https://github.com/HaxyM/crap/wiki/valueContainer) accepting values of type `Type`. Creates `isSortedValue` containing passed values (same as above) (for details see [isSortedForType :: values](https://github.com/HaxyM/crap/wiki/isSortedForType::values)).
 ## Usage example
 ```c++
-#include "algorithm/issortedfortype.h"
+#include <crap/algorithm.d/issortedfortype.h>
 
 int main()
 {
