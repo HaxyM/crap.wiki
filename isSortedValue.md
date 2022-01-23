@@ -1,5 +1,6 @@
 # crap :: isSortedValue
-Defined in "algorithm/issortedvalue.h".
+Defined in "crap/algorithm.d/issortedvalue.h".\
+Defined in "crap/algorithm".
 ***
 ```c++
 template <class Type, template <Type, Type> class Comparator, Type ... Values>
@@ -17,8 +18,8 @@ Checks if passed `Values...` are sorted according to passed `Comparator`.
 * `value` - true if `Values...` are sorted according to passed `Comparator`. False if not.
 ## Usage example
 ```c++
-#include "algorithm/issortedvalue.h"
-#include "functional/comparatorsfortype.h"
+#include <crap/algorithm.d/issortedvalue.h>
+#include <crap/functional.d/comparatorsfortype.h>
 
 int main()
 {
