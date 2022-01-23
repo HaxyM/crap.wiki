@@ -19,7 +19,7 @@ Returns if none of `Types...` satisfies `Operator` acting on each of them.
 `constexpr operator value_type () const noexcept` - casts whole object to its `value_type` returning `value`.
 ## Usage example
 ```c++
-#include <crap/algorithm.d/noneOfType.h>
+#include <crap/algorithm.d/noneoftype.h>
 #include <type_traits>
 
 template <class ... FieldTypes> class MyAwsomeTuple
@@ -30,8 +30,8 @@ template <class ... FieldTypes> class MyAwsomeTuple
 };
 ```
 ## See also
-* [allOfType](https://github.com/HaxyM/crap/wiki/allOfType)
-* [allOfValue](https://github.com/HaxyM/crap/wiki/allOfValue)
-* [anyOfType](https://github.com/HaxyM/crap/wiki/anyOfType)
-* [anyOfValue](https://github.com/HaxyM/crap/wiki/anyOfValue)
-* [noneOfValue](https://github.com/HaxyM/crap/wiki/noneOfValue)
+* [allOfType](https://github.com/HaxyM/crap/wiki/allOfType),
+* [allOfValue](https://github.com/HaxyM/crap/wiki/allOfValue),
+* [anyOfType](https://github.com/HaxyM/crap/wiki/anyOfType),
+* [anyOfValue](https://github.com/HaxyM/crap/wiki/anyOfValue),
+* [noneOfValue](https://github.com/HaxyM/crap/wiki/noneOfValue).
