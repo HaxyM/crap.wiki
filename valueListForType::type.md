@@ -1,5 +1,6 @@
 # crap :: valueListForType \<Type> :: type
-Defined in "utility/valuelistfortype.h".
+Defined in "crap/utility.d/valuelistfortype.h".\
+Defined in "crap/utility".
 ***
 ```c++
 template <class Type> struct valueListForType
@@ -15,8 +16,8 @@ Container (see [value contaner](https://github.com/HaxyM/crap/wiki/container)) c
 * `Values...` - values of type `Type` (see [valueListForType](https://github.com/HaxyM/crap/wiki/valueListForType)) to be passed to `valueList` (see [valueList](https://github.com/HaxyM/crap/wiki/valueList)) being created.
 ## Usage example
 ```c++
-#include "utility/valuelistfortype.h"
-#include "utility/printer.h"
+#include <crap/utility.d/valuelistfortype.h>
+#include <crap/utility.d/printer.h>
 
 #include <iotsream>
 
