@@ -1,5 +1,6 @@
 # crap :: valueList <Type, Values...> :: size
-Defined in "utility/valuelist.h"
+Defined in "crap/utility.d/valuelist.h".\
+Defined in "crap/utility".
 ***
 ```c++
 template <class Type, Values...> struct valueList
@@ -13,7 +14,7 @@ template <class Type, Values...> struct valueList
 Member constant of `valueList`. Stores numer of elements present in collection.
 ## Usage example
 ```c++
-#include "utility/valuelist.h"
+#include <crap/utility.d/valuelist.h>
 
 #include <iostream>
 
