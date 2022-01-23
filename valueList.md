@@ -1,5 +1,6 @@
 # crap :: valueList
-Defined in "utility/valuelist.h"
+Defined in "crap/utility.d/valuelist.h".\
+Defined in "crap/utility".
 ***
 ```c++
 template <class Type, Type ... Values> struct valueList;
@@ -23,8 +24,8 @@ Basic structure storing and operating on `Values...` of type `Type`.
 * `since` - copies subset of collection since passed point into passed container (for details see [valueList :: since](https://github.com/HaxyM/crap/wiki/valueList::since)).
 ## Usage example
 ```c++
-#include "utility/printer.h"
-#include "utility/valuelist.h"
+#include <crap/utility.d/printer.h>
+#include <crap/utility.d/valuelist.h>
 
 #include <iostream>
 
