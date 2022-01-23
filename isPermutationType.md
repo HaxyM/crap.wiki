@@ -1,5 +1,6 @@
 # crap :: isPermutationType
-Defined in "algorithm/ispermutationtype.h"
+Defined in "crap/algorithm.d/ispermutationtype.h".\
+Defined in "crap/algorithm".
 ***
 ```c++
 template <template <class, class> class Operator, class ... Types1> struct isPermutationType;
@@ -15,14 +16,15 @@ Checks if passed `Types1...` are (according to comparing for equality `Operator`
 * `with` - give possibility to pass second set of arguments named `Types2...` (for details see [isPermutationType :: with](https://github.com/HaxyM/crap/wiki/isPermutationType::with)).
 ## Usage example
 ```c++
-#include "algorithm/ispermutationtype.h"
+#include <crap/algorithm.d/ispermutationtype.h>
 
-template <class ... Types> class myVariant
+template <class ... Types> class myAwsomeVariant
 {
  /*...*/
  template <class ... OtherTypes,
  std :: enable_if_t<crap :: isPermutationType <std :: is_same, Types...> :: template with<OtherTypes...>(), void*> = nullptr>
- myVariant(const myVariant<OtherTypes...>&); //Allow copying from other variants if their types form permutation of this one.
+ myAwsomeVariant(const myAwsomeVariant<OtherTypes...>&);
+ //Allow copying from other variants if their types form permutation of this one.
  /*...*/
 };
 ```
