@@ -1,5 +1,6 @@
 # crap :: valueList <Type, Values...> :: Till
-Defined in "utility/valuelist.h"
+Defined in "crap/utility.d/valuelist.h".\
+Defined in "crap/utility".
 ***
 ```c++
 template <class Type, Type ... Values> struct valueList
@@ -18,10 +19,10 @@ Member type of `valueList` (see [valueList](https://github.com/HaxyM/crap/wiki/v
 * `type` - source (see [value source](https://github.com/HaxyM/crap/wiki/valueSource)) for subset being created (for details see [valueList::Till::type](https://github.com/HaxyM/crap/wiki/valueList::Till(struct)::type)).
 ## Usage example
 ```c++
-#include "utility/valuelist.h"
-#include "utility/printer.h"
+#include <crap/utility.d/valuelist.h>
+#include <crap/utility.d/printer.h>
 
-#include "algorithm/issortedfortype.h"
+#include <crap/algorithm.d/issortedfortype.h>
 
 #include <iostream>
 
