@@ -1,5 +1,6 @@
 # crap :: isPermutationType
-Defined in "algorithm/ispermutationtype.h"
+Defined in "crap/algorithm.d/ispermutationtype.h".\
+Defined in "crap/algorithm".
 ***
 ```c++
 template <template <class, class> class Operator, class ... Types1> struct isPermutationType
@@ -19,14 +20,15 @@ Nested in `isPermutationType` (for details see [isPermutationType](https://githu
 * `value` - true if `Types1...` is permutation of `Types2...` where equality is defined by `Operator` (see `Operator` in [isPermutationType - Template parameters](https://github.com/HaxyM/crap/wiki/isPermutation#template-parameters) section) binary comparator. False if not.
 ## Usage example
 ```c++
-#include "algorithm/ispermutationtype.h"
+#include "crap/algorithm.d/ispermutationtype.h"
 
-template <class ... Types> class myVariant
+template <class ... Types> class myAwsomeVariant
 {
  /*...*/
  template <class ... OtherTypes,
  std :: enable_if_t<crap :: isPermutationType <std :: is_same, Types...> :: template with<OtherTypes...>(), void*> = nullptr>
- myVariant(const myVariant<OtherTypes...>&); //Allow copying from other variants if their types form permutation of this one.
+ myAwsomeVariant(const myAwsomeVariant<OtherTypes...>&);
+ //Allow copying from other variants if their types form permutation of this one.
  /*...*/
 };
 ```
