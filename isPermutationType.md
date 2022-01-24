@@ -6,10 +6,10 @@ Defined in "crap/algorithm".
 template <template <class, class> class Operator, class ... Types1> struct isPermutationType;
 ```
 ***
-Checks if passed `Types1...` are (according to comparing for equality `Operator`) premutation of other `Types2...` passed by `with` member type (for details see [isPermutationType :: with](https://github.com/HaxyM/crap/wiki/isPermutation::with)).
+Checks if passed `Types1...` are (according to comparing for equality `Operator`) premutation of other `Types2...` passed by `with` member type (for details see [isPermutationType :: with](https://github.com/HaxyM/crap/wiki/isPermutationType::with)).
 ## Template parameters
 * `Operator` - comparator checking for equality.
-* `Types1...` - types to be checked if are forming a permutation of `Types2...` (for details see [isPermutationType :: with](https://github.com/HaxyM/crap/wiki/isPermutation::with)).
+* `Types1...` - types to be checked if are forming a permutation of `Types2...` (for details see [isPermutationType :: with](https://github.com/HaxyM/crap/wiki/isPermutationType::with)).
 ***
 ## Layout
 ### Member types
