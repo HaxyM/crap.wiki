@@ -11,13 +11,13 @@ template <template <class, class> class Operator, class ... Types1> struct isPer
 };
 ```
 ***
-Nested in `isPermutationType` (for details see [isPermutationType](https://github.com/HaxyM/crap/wiki/isPermutation)). Checks if passed `Types1...` (by `isPartitionType` nesting type - for details see [isPermutationType - Template parameters](https://github.com/HaxyM/crap/wiki/isPermutation#template-parameters) section) are (according to comparing for equality `Operator` passed by `isPartitionType` nesting type - for detials see [isPermutationType - Template parameters](https://github.com/HaxyM/crap/wiki/isPermutation#template-parameters) section) premutation of other `Types2...`.
+Nested in `isPermutationType` (for details see [isPermutationType](https://github.com/HaxyM/crap/wiki/isPermutationType)). Checks if passed `Types1...` (by `isPartitionType` nesting type - for details see [isPermutationType - Template parameters](https://github.com/HaxyM/crap/wiki/isPermutationType#template-parameters) section) are (according to comparing for equality `Operator` passed by `isPartitionType` nesting type - for detials see [isPermutationType - Template parameters](https://github.com/HaxyM/crap/wiki/isPermutationType#template-parameters) section) premutation of other `Types2...`.
 ## Template parameters
-* `Types2...` - types to be checked if are forming a permutation of `Types1...` (for details see [isPermutationType - Template parameters](https://github.com/HaxyM/crap/wiki/isPermutation#template-parameters) section) with equality defined by `Operator` (for details see [isPermutationType - Template parameters](https://github.com/HaxyM/crap/wiki/isPermutation#template-parameters) section) binary comparator.
+* `Types2...` - types to be checked if are forming a permutation of `Types1...` (for details see [isPermutationType - Template parameters](https://github.com/HaxyM/crap/wiki/isPermutationType#template-parameters) section) with equality defined by `Operator` (for details see [isPermutationType - Template parameters](https://github.com/HaxyM/crap/wiki/isPermutationType#template-parameters) section) binary comparator.
 ***
 ## Layout
 ### Memeber constants
-* `value` - true if `Types1...` is permutation of `Types2...` where equality is defined by `Operator` (see `Operator` in [isPermutationType - Template parameters](https://github.com/HaxyM/crap/wiki/isPermutation#template-parameters) section) binary comparator. False if not.
+* `value` - true if `Types1...` is permutation of `Types2...` where equality is defined by `Operator` (see `Operator` in [isPermutationType - Template parameters](https://github.com/HaxyM/crap/wiki/isPermutationType#template-parameters) section) binary comparator. False if not.
 ### Member types
 * `value_type` - type of field `value`. May not be `bool` but should be castable to this type.
 ### Member functions
