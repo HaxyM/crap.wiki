@@ -21,6 +21,10 @@ Creates `lessValue` (see [lessValue](https://github.com/HaxyM/crap/wiki/lessValu
 ## Layout
 ### Member constants
 * `value` - true if `Value1` compares less to `Value2`. False if not.
+### Member types
+* `value_type` - type of field `value`. May not be `bool` but should be castable to this type.
+### Member functions
+* `constexpr operator value_type () const noexcept` - casts whole object to its `value_type` returning `value`.
 ## Usage example
 ```c++
 #include <crap/functional.d/comparatorsfortype.h>
