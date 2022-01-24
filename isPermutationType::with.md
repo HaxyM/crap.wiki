@@ -18,6 +18,10 @@ Nested in `isPermutationType` (for details see [isPermutationType](https://githu
 ## Layout
 ### Memeber constants
 * `value` - true if `Types1...` is permutation of `Types2...` where equality is defined by `Operator` (see `Operator` in [isPermutationType - Template parameters](https://github.com/HaxyM/crap/wiki/isPermutation#template-parameters) section) binary comparator. False if not.
+### Member types
+* `value_type` - type of field `value`. May not be `bool` but should be castable to this type.
+### Member functions
+* `constexpr operator value_type () const noexcept` - casts whole object to its `value_type` returning `value`.
 ## Usage example
 ```c++
 #include "crap/algorithm.d/ispermutationtype.h"
