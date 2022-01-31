@@ -19,7 +19,7 @@ Creates `dividesValue` (see [dividesValue](https://github.com/HaxyM/crap/wiki/di
 ***
 ## Layout
 ### Member constants
-* `value` - holds result of operation. If `Values...` is single element, value holds that element.
+* `value` - holds result of operation. If `Values...` is single element, value holds that element. If `Values...` is empty whole operation is not defined.
 ### Member types
 * `value_type` - type of field `value`. May not be `Type` but should be castable to this type.
 ### Member functions
