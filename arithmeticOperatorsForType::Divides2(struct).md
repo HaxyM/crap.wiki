@@ -1,4 +1,4 @@
-# crap :: arithmeticOperatorsForType :: Divides
+# crap :: arithmeticOperatorsForType :: Divides2
 Defined in "crap/functional.d/arithmeticoperatorsfortype.h".\
 Defined in "crap/functional".
 ***
