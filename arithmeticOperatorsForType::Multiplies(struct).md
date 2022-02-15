@@ -30,7 +30,7 @@ Creates `multipliesValue` (see [multipliesValue](https://github.com/HaxyM/crap/w
 
 int main()
 {
- static_assert(crap :: arithmeticOperatorsForType <unsigned int> :: template Multiplies<>{} == 1u, "identity should be 42");
+ static_assert(crap :: arithmeticOperatorsForType <unsigned int> :: template Multiplies<>{} == 1u, "identity should be 1");
  static_assert(crap :: arithmeticOperatorsForType <unsigned int> :: template Multiplies<42u>{} == 42u, "42 should be 42");
  static_assert(crap :: arithmeticOperatorsForType <unsigned int> :: template Multiplies<6u, 7u>{} == 42u, "6 * 7 should be 42");
  static_assert(crap :: arithmeticOperatorsForType <unsigned int> :: template Multiplies<42u, 1u>{} == 42u, "42 * 1 should be 42");
